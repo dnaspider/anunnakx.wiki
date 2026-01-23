@@ -13,7 +13,8 @@ The second slot is set to 2 and is a limiter. Most likely you won't have to adju
 </pre>
 <pre>When using &lt;db> algos &lt;!#!> (get output from line #) or &lt;!#!in:> (with sanity check),
 run &lt;db> to print the database to the terminal and get the line # from there
-because CTRL+S (db.txt update) will compress multi-line io's and will also remove blank lines.
+because pressing CTRL+S (db.txt update) will compress multi-line io's to one line
+(blank lines in the editor won't be added as well as lines that start with a space).
 </pre>
 <pre>Easter egg:
 Use &lt;dna:> to change the title of the program. 
