@@ -1,4 +1,14 @@
-<pre>Anunnaki Keyboard (v1.0.0.5)
+<pre>
+       /    \
+  __ // \  / \\ __
+ / / \\  \/  // \ \
+/ /   ANUNNAKi    \ \
+\ \   // .7 \\    / /
+ \_\ //  /\  \\ /_/
+     \\ /  \ //
+       \    /
+
+Anunnaki Keyboard
 
 ?+ESC           Help
 X+ESC           Exit
@@ -11,6 +21,7 @@ G+ESC           RGBXY to clipboard (cb) in 3 sec.
 Set mouse pointer over target, press G+ESC, then move it away
 
 Input Output Syntax (c:\anu\db.txt)
+i:o
 i o             Use space or - for auto backspace input
 i-o
 i>o             Use > for remember input for [RepeatKey]
@@ -24,26 +35,29 @@ i &lt;i:>
 i               Fallthrough
 ii o
 
-Use RCTRL, F2, RSHIFT+LSHIFT, or COMMA+ESC after input to run
+Use RCTRL, F2, PAUSE, RSHIFT+LSHIFT, or COMMA+ESC after input to run
 
 Repeat:
-Use PAUSE [RepeatKey 69], RCTRL+LCTRL, or EQUAL+ESC
+Use SCROLL [RepeatKey 70], RCTRL+LCTRL, or EQUAL+ESC
 
 Clear input:
 Hold RSHIFT, Press LSHIFT three times
 
 Settings
-&lt;se>            Reload; print to console. Use SE to only print
+&lt;se>            Reload and show
 &lt;se:>           Load other (&lt;se:c:\anu\se1.txt>)
+&lt;SE>            Reload
 
 Database
-&lt;db>            Print
+&lt;db>            Show
 &lt;db:>           Load too. Use se.txt [Database] for fresh db
+&lt;DB>            Reload
 
 Mouse event
 &lt;~>             Set current position
 &lt;xy:>           Move to
-&lt;xy~:>          Auto set. Use &lt;~~> to return where it was
+&lt;xy~:>          Auto set
+&lt;~~>            Return
 &lt;lc>            LEFT CLICK
 &lt;rc>            RIGHT
 &lt;mc>            MIDDLE
@@ -92,8 +106,8 @@ Open true false link slots with SPACE
 Continue if true or false. Use &lt;
 &lt;ifapp~:t,1,1,&lt; &lt;>
 
-Loop feedback message. Use ' (optional)
-&lt;ifapp~:'?'t,1,1,&lt;t: &lt;f:>
+Loop feedback message. Use '
+&lt;ifapp~:'?'t,1,1,&lt;t: &lt;f:> (extended)
 
 Link and continue. Use &lt;
 &lt;ifapp~:t, 1, 1, &lt;t: &lt;f:>&lt;'1>
@@ -109,10 +123,11 @@ in &lt;out:>
 &lt;t:>&lt;'\Gtrue\W>
 &lt;f:>&lt;'\Rfalse\W>
 
-Print to console:
+Print to Terminal:
 &lt;:x\n>  Custom message
 &lt;'x>    Auto newline
 &lt;' x>   No print. Use SPACE
+&lt;'>             Print input
 
 Options:
 \1-9    Color (or use \012\, \R, \G, \B, \W)
