@@ -1,7 +1,7 @@
 <pre>C:\anu\se.txt (v1.0.0.5)
 StartHidden: 0
-Settings: C:\anu\se.txt
-Database: C:\anu\db.txt
+Settings: c:\anu\se.txt
+Database: c:\anu\db.txt
 DbMultiLineDelimiter: \n
 ReplacerDb:
 UTF8: 1
@@ -13,9 +13,9 @@ CloseCtrlMode: 1
 RSHIFT+CtrlKey_Toggle: 1
 CtrlScanOnlyMode: 0
 RSHIFT+LSHIFT_Only: 0
-RepeatKey: 69
+RepeatKey: 70
 PauseKey: 88
-RgbScaleLayout: 1
+RgbScaleLayout: 2
 Frequency: 160
 Kb_Key_0: 0
 Kb_Key_1: 1
@@ -111,10 +111,10 @@ Kb_Key_Right_Bracket:
 Kb_Key_Semicolon:
 Kb_Key_Space:
 Kb_Key_Tab:
+Kb_Key_Pause: >
 AutoBs_RepeatKey: 0
 Editor: Visual Studio Code
 EditorDb: db.txt - Visual Studio Code
 EditorSe: se.txt - Visual Studio Code
 Loop_Insert_Text:
-ManualRepeat: 1
 </pre>
