@@ -15,7 +15,7 @@ CtrlScanOnlyMode: 0
 RSHIFT+LSHIFT_Only: 0
 RepeatKey: 70
 PauseKey: 88
-RgbScaleLayout: 2
+RgbScaleLayout: 1
 Frequency: 160
 Kb_Key_0: 0
 Kb_Key_1: 1
