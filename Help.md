@@ -3,7 +3,7 @@
   __ // \  / \\ __
  / / \\  \/  // \ \
 / /   ANUNNAKi   \ \
-\ \   // .7 \\   / /
+\ \   // .8 \\   / /
  \_\ //  /\  \\ /_/
      \\ /  \ //
        \    /
@@ -47,6 +47,7 @@ Settings
 &lt;se>            Reload and show
 &lt;se:>           Load other (&lt;se:c:\anu\se1.txt>)
 &lt;SE>            Reload
+&lt;SE:>           Soft load
 
 Database
 &lt;db>            Show
@@ -71,7 +72,7 @@ Mouse event
 &lt;su>            UP
 &lt;sr>            RIGHT
 &lt;sd>            DOWN
-&lt;test:>&lt;xy: 0 0>&lt;lc2>
+&lt;test:>&lt;xy: 0 0>&lt;lc 2>
 
 Window controls:
 &lt;ifapp:>        If app is open
@@ -127,7 +128,7 @@ Print to Terminal:
 &lt;:x\n>  Custom message
 &lt;'x>    Auto newline
 &lt;' x>   No print. Use SPACE
-&lt;'>             Print input
+&lt;'>     Print input
 
 Options:
 \1-9    Color (or use \012\, \R, \G, \B, \W)
@@ -168,9 +169,9 @@ Keyboard
 &lt;pause>
 &lt;caps>
 &lt;menu>
-&lt;win1>
+&lt;win 1>         Multi press
 
-in &lt;shift>&lt;left3>&lt;shift->&lt;ctrl>x&lt;ctrl->
+in &lt;shift>&lt;left 3>&lt;shift->&lt;ctrl>x&lt;ctrl->
 
 Sleep
 &lt;,>             160 milliseconds
@@ -184,7 +185,7 @@ Message box. Options: \SPACE \g \n
 &lt;yesno: title continue?>
 
 Replace cb
-&lt;replace:\r\n x>
+&lt;replace:(\r\n) x$1>
 
 &lt;upper>         Uppercase cb
 &lt;lower>
