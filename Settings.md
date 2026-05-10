@@ -1,4 +1,4 @@
-<pre>C:\anu\se.txt (v1.0.0.5)
+<pre>C:\anu\se.txt
 StartHidden: 0
 Settings: c:\anu\se.txt
 Database: c:\anu\db.txt
@@ -8,7 +8,7 @@ UTF8: 1
 Debug: 0
 ShowInput: 1
 InputLength: 2
-CtrlKey: 29 2
+CtrlKey: 29 700
 CloseCtrlMode: 1
 RSHIFT+CtrlKey_Toggle: 1
 CtrlScanOnlyMode: 0
