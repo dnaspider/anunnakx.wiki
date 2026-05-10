@@ -3,7 +3,7 @@
   __ // \  / \\ __
  / / \\  \/  // \ \
 / /   ANUNNAKi   \ \
-\ \   // .8 \\   / /
+\ \   //.12 \\   / /
  \_\ //  /\  \\ /_/
      \\ /  \ //
        \    /
@@ -16,7 +16,7 @@ H+ESC           Toggle visibility
 P+ESC           &lt;xy:>
 A+ESC           &lt;ifapp~:>
 R+ESC           &lt;ifrgb:>
-L+ESC           Toggle [se.txt RSHIFT+LSHIFT_Only]
+L+ESC           Toggle se.txt [RSHIFT+LSHIFT_Only]
 G+ESC           RGBXY to clipboard (cb) in 3 sec.
 Set mouse pointer over target, press G+ESC, then move it away
 
@@ -26,22 +26,29 @@ i o             Use space or - for auto backspace input
 i-o
 i>o             Use > for remember input for [RepeatKey]
 
-i\>o            Use this format to ignore tabs and new lines
+i\>             Use this format to ignore tabs and newlines
+        o
 \
 
-&lt;i:>o           Link
+&lt;i:>o           Link. Use : or -
 i &lt;i:>
 
 i               Fallthrough
 ii o
 
-Use RCTRL, F2, PAUSE, RSHIFT+LSHIFT, or COMMA+ESC after input to run
+Use RCTRL, F2, PAUSE, RSHIFT+LSHIFT, or COMMA+ESC after input to run (or to toggle &lt; if no input)
 
-Repeat:
+Repeat
 Use SCROLL [RepeatKey 70], RCTRL+LCTRL, or EQUAL+ESC
 
-Clear input:
+Clear input
 Hold RSHIFT, Press LSHIFT three times
+
+Use &lt;anu> to run its output when program starts
+
+&lt;'''            0 db underneath
+
+Output:
 
 Settings
 &lt;se>            Reload and show
@@ -72,15 +79,17 @@ Mouse event
 &lt;su>            UP
 &lt;sr>            RIGHT
 &lt;sd>            DOWN
-&lt;test:>&lt;xy: 0 0>&lt;lc 2>
+in &lt;xy: 0 0>&lt;lc 2>
 
-Window controls:
-&lt;ifapp:>        If app is open
+Window controls
+&lt;ifapp:>        If app is open; continue
 &lt;ifapp~:>       Use ~ to move app to foreground
 &lt;ifApp:>        Use A to check if app window is in focus
 
-Syntax
+Full syntax
 &lt;ifapp~: 'title | Title, *, ms n, t: f:'>
+
+Use ' before the closing > for final ms delay (optional)
 
 Stop if false
 &lt;ifapp~: title>
@@ -88,62 +97,52 @@ Stop if false
 Loop. Check every 160ms
 &lt;ifapp~: title,>
 
+Loop feedback message. Use ' (prepend to title)
+&lt;ifapp~: '?'t,> (extended)
+
 Check 3 times. 3000ms delay
-&lt;ifapp~: t, 3, 3000>
+&lt;ifapp~: 't, 3, 3000>
 
 Loop infinitely
-&lt;ifapp~: t, 1, 1000,> or
-&lt;ifapp~: t, 1, 1000, :> or - instead of :
+&lt;ifapp~: 't, 1, 1000,>
 
-Link to false if false
+Link to &lt;f:> if false
 &lt;ifapp~: t, 1, 1, f:>
 &lt;f:>&lt;'F>
 
-Open true false link slots with SPACE
+Link to &lt;t:> if true (true false slot)
 &lt;ifapp~: t, 1, 1, t: f:>
 &lt;t:>&lt;'T>
 &lt;f:>&lt;'F>
 
-Continue if true or false. Use &lt;
-&lt;ifapp~:t,1,1,&lt; &lt;>
-
-Loop feedback message. Use '
-&lt;ifapp~:'?'t,1,1,&lt;t: &lt;f:> (extended)
-
 Link and continue. Use &lt;
-&lt;ifapp~:t, 1, 1, &lt;t: &lt;f:>&lt;'1>
+&lt;ifapp~: t, 1, 1, &lt;t: &lt;f:>&lt;'1>
 
-Use , in false slot for retry
-&lt;ifapp~:'t,1,1,&lt;t: ,>&lt;:1>
+Options for true false slot. Use &lt;db> algos or
+&lt;               Continue
+,               Retry (false slot)
+!               Link to output below
+^               Above
 
-Use ' before the closing > for final ms delay (optional)
-
-Example:
-in &lt;out:>
-&lt;out:>&lt;ifapp~: '\R?\7'db.txt, 1, 1000, &lt;t: f:'>&lt;'true>
-&lt;t:>&lt;'\Gtrue\W>
-&lt;f:>&lt;'\Rfalse\W>
-
-Print to Terminal:
-&lt;:x\n>  Custom message
-&lt;'x>    Auto newline
-&lt;' x>   No print. Use SPACE
-&lt;'>     Print input
-
-Options:
-\1-9    Color (or use \012\, \R, \G, \B, \W)
-\n      Newline
-\t      Tab
-\T      Time
-\g      >
-\c      Cb
-\0C\    Toggle
-
+Print to Terminal
+&lt;:x\n>          Custom message
+&lt;'x>            Auto newline
+&lt;' x>           No print. Use SPACE
 &lt;''x>0          Use '' to dead line to the right
-&lt;'''            0 db underneath
 
-Use &lt;anu> to run on start
-&lt;anu>&lt;'\T>
+Print options
+\1              Color (1-9). Or use \012\ \R \G \B \W \00\
+\n              Newline
+\t              Tab
+\T              Time
+\g              >
+\c              Cb
+\i              Input
+\+              Counter
+\'              Ignore
+\,              Clock. Use before and after codes for time elapsed (ms)
+\*              Toggle multi-run
+\0C\            Toggle only \n mode
 
 Keyboard
 &lt;ctrl>          Hold key
@@ -169,8 +168,13 @@ Keyboard
 &lt;pause>
 &lt;caps>
 &lt;menu>
+&lt;pause>
+&lt;ins>
+&lt;pu>
+&lt;pd>
+&lt;ps>
+&lt;f12>
 &lt;win 1>         Multi press
-
 in &lt;shift>&lt;left 3>&lt;shift->&lt;ctrl>x&lt;ctrl->
 
 Sleep
@@ -179,34 +183,29 @@ Sleep
 &lt;,10000 40>     Make it escapable (Hold ESC; F12 pause/resume)
 
 Output speed
-&lt;speed:160>
+&lt;speed: 160>
 
-Message box. Options: \SPACE \g \n
-&lt;yesno: title continue?>
+Message box
+&lt;yesno: Title\ here Continue\n?>
 
 Replace cb
-&lt;replace:(\r\n) x$1>
+&lt;replace: (\r\n) x$1>
 
 &lt;upper>         Uppercase cb
 &lt;lower>
 
-Set se.txt [ReplacerDb c:\anu\db.txt] for replacer ability
-te {x:}
-x:1
-
-Audio:
 &lt;Audio: c:\anu\fx.wav>
 &lt;audio: play c:\anu\fx.mp3>
 
 Set se.txt [RgbScaleLayout] to match Display settings > Scale & layout. [1.00] is 100%
-&lt;ifrgb:>        Continue running if rgbxy is true
+&lt;ifrgb:>        Continue running if rgbxy is true (x y optional or use . for current location)
 &lt;ifrgb~:>       Use ~ to move mouse pointer to x y if r g b x y is true
 
 Syntax          Use either & or | (optional)
 &lt;ifrgb~: 'r g b x y & r g b x y, *, ms n, t: f:'>
 
 &lt;ifcb:>         Options:
-&lt;ifcble:>       == != &lt; &lt;= g g= (logical)
+&lt;ifcb!=:>       == != &lt; &lt;= g g= (logical)
 &lt;ifcbf:>        Regex find
 &lt;ifcbF:>        Find
 &lt;ifcbS:>        Starts with
@@ -215,35 +214,47 @@ Syntax          Use either & or | (optional)
 
 &lt;ifxy:>         Same logical options
 
-&lt;xy>    Type
+Counter
+&lt;+>             Out
+&lt;+:1>           Adjust counter with math. Use + - * / %
+&lt;+: 1>          Use space for cb counter
+&lt;if+:>          Stop if counters value is true. Same logical options
+&lt;if+:1 x:>      Link to &lt;x:> if counters value equals 1. Use space followed by the link
+
+Manual controls
+&lt;!:>            Set input; return
+&lt;!!:>           Set repeat
+&lt;!!!:>          Detach run
+
+&lt;app>           To cb
+&lt;xy>            Out
 &lt;rgb>
-&lt;app>   Cb
-&lt;cb>    Paste
-&lt;cb:>   Set
+&lt;time>
+&lt;time:>
 
-Manual controls:
-&lt;!:>    Set input; return
-&lt;!!:>   Set repeat
-&lt;!!!:>  Detach run
+&lt;cb>            Paste
+&lt;cb:>           Set
 
-&lt;db> algos:
+&lt;db> algos (Use : or -)
 &lt;in:>           Scan db from top to bottom
 &lt;!in:>          Strat scan at next line for &lt;in:> (full circle). Use !
 &lt;^in:>          Upwards scan. Use ^
-&lt;!#!>           Get output from line #
+&lt;!#!>           Get output from &lt;db> line #. Use . for current
 &lt;!#!in:>        With sanity check
 
 Misc.
-Use \\\\g for > in &lt;ifapp:>. Everywhere else \g
-Other: \, \| \&
+\\\\g           Inside &lt;ifapp:> for >
+Other           \g \, \| \&
 
 CTRL+S inside
-[EditorDb] to rebuild [Database]
-[EditorSe] push new settings
+[EditorDb]      Rebuild [Database]
+[EditorSe]      Push new settings
 
-[Debug 2] Assume
+[Debug 2]       Assume
 
-External:
-Use legacy terminal: WIN + "Terminal settings" > Windows Console Host
-VS Code: "[plaintext]": { "editor.insertSpaces": false,
+Set se.txt [ReplacerDb c:\anu\db.txt] for replacer ability
+in {x:}
+x:1
+
+VS Code:        "[plaintext]": { "editor.insertSpaces": false, "editor.detectIndentation": false
 </pre>
