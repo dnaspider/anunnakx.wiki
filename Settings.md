@@ -116,5 +116,4 @@ AutoBs_RepeatKey: 0
 Editor: Visual Studio Code
 EditorDb: db.txt - Visual Studio Code
 EditorSe: se.txt - Visual Studio Code
-Loop_Insert_Text:
 </pre>
