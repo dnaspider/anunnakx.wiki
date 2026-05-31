@@ -1,16 +1,4 @@
-<pre>
-       /    \
-  __ // \  / \\ __
- / / \\  \/  // \ \
-/ /   ANUNNAKi   \ \
-\ \   //.12 \\   / /
- \_\ //  /\  \\ /_/
-     \\ /  \ //
-       \    /
-
-Anunnaki Keyboard
-
-?+ESC           Help
+<pre>?+ESC           Help
 X+ESC           Exit
 H+ESC           Toggle visibility
 P+ESC           &lt;xy:>
@@ -48,7 +36,7 @@ Use &lt;anu> to run its output when program starts
 
 &lt;'''            0 db underneath
 
-Output:
+Output section:
 
 Settings
 &lt;se>            Reload and show
@@ -61,7 +49,7 @@ Database
 &lt;db:>           Load too. Use se.txt [Database] for fresh db
 &lt;DB>            Reload
 
-Mouse event
+Mouse controls
 &lt;~>             Set current position
 &lt;xy:>           Move to
 &lt;xy~:>          Auto set
@@ -140,11 +128,11 @@ Print options
 \i              Input
 \+              Counter
 \'              Ignore
-\,              Clock. Use before and after codes for time elapsed (ms)
-\*              Toggle multi-run
-\0C\            Toggle only \n mode
+\,              Use before and after codes for time elapsed (ms)
+\*              Block input until finished
+\0C\            Toggle slash commands. Newline only
 
-Keyboard
+Keyboard controls
 &lt;ctrl>          Hold key
 &lt;shift>
 &lt;alt>
@@ -234,16 +222,21 @@ Manual controls
 
 &lt;cb>            Paste
 &lt;cb:>           Set
+&lt;cb+:>          Append
+&lt;cb-:>          Prepend
+&lt;cl>            Length
 
-&lt;db> algos (Use : or -)
+&lt;db> algos. Use : or -
 &lt;in:>           Scan db from top to bottom
 &lt;!in:>          Strat scan at next line for &lt;in:> (full circle). Use !
 &lt;^in:>          Upwards scan. Use ^
 &lt;!#!>           Get output from &lt;db> line #. Use . for current
 &lt;!#!in:>        With sanity check
+&lt;!>             Get output from line below
+&lt;^>             Above
 
 Misc.
-\\\\g           Inside &lt;ifapp:> for >
+\\\\g           Inside &lt;ifapp:>... for >
 Other           \g \, \| \&
 
 CTRL+S inside
@@ -254,7 +247,7 @@ CTRL+S inside
 
 Set se.txt [ReplacerDb c:\anu\db.txt] for replacer ability
 in {x:}
-x:1
+x:out
 
 VS Code:        "[plaintext]": { "editor.insertSpaces": false, "editor.detectIndentation": false
 </pre>
