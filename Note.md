@@ -1,3 +1,6 @@
+<pre>If in WIN+L and press CTRL for whatever reason, will have to press CtrlKey or 
+hold RSHIFT and press LSHIFT three times after you sign back in for input to come back.
+</pre>
 <pre>se.txt [CtrlKey: 29 700]
 The first slot is set to the scan code for RCTRL and can only be set to 29 or 0.
 If set to 0, it will disable CtrlKey, RCTRL+LCTRL, and RSHIFT+RCTRL.
