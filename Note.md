@@ -7,7 +7,7 @@ The first slot is set to the scan code for RCTRL and can only be set to 29 or 0.
 If set to 0, it will disable CtrlKey, RCTRL+LCTRL, and RSHIFT+RCTRL.
 The second slot is set to 700 and is a limiter. Most likely you won't have to adjust this.
 </pre>
-<pre>When using &lt;db> algos &lt;!#!> (get output from line #) or &lt;!#!in:> (with sanity check),
+<pre>(v.15) When using &lt;db> algos &lt;!#!> (get output from line #) or &lt;!#!in:> (with sanity check),
 run &lt;db> to print the database to the terminal and get the line # from there
 because pressing CTRL+S (db.txt update) will compress multi-line io's to one line
 (blank lines in the editor won't be added as well as lines that start with a space).
