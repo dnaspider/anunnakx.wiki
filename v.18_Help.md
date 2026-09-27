@@ -226,6 +226,7 @@ Manual controls
 &lt;cb+:>          Append
 &lt;cb-:>          Prepend
 &lt;cl>            Length
+&lt;cr>            Run
 
 Misc.
 \\\\g           Inside &lt;ifapp:>... for >
