@@ -1,4 +1,5 @@
 <pre>C:\anu\se.txt
+
 StartHidden: 0
 Settings: c:\anu\se.txt
 Database: c:\anu\db.txt
@@ -13,9 +14,10 @@ CloseCtrlMode: 1
 RSHIFT+CtrlKey_Toggle: 1
 CtrlScanOnlyMode: 0
 RSHIFT+LSHIFT_Only: 0
+UnlockKey: 60 01
 RepeatKey: 70
 PauseKey: 88
-RgbScaleLayout: 1
+RgbScaleLayout: 1.0
 Frequency: 160
 Kb_Key_0: 0
 Kb_Key_1: 1
