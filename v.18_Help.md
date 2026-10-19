@@ -236,10 +236,22 @@ CTRL+S inside
 [EditorDb]      Rebuild [Database]
 [EditorSe]      Push new settings
 
-[Debug 2]       Assume
+se.txt (settings):
+Debug 2
+0: check if number, 2: no check, 1: show scancode (sc)
+
+RSHIFTLSHIFT_Only 2
+0: off, otherwise 1: &lt;, 2: blank input
+
+Unlock_Key 60 02
+60: sc for F2, 0: no backspace (optional), 2: press twice
+
+CtrlKey 29 700
+29: sc for RCTRL, 700: press within duration (ms), 0: disable CtrlKey & RSHIFT+RCTRL & RCTRL+LCTRL
 
 Set se.txt [ReplacerDb c:\anu\db.txt] for replacer ability
 in {x:}
 x:out
 
-VS Code:        "[plaintext]": { "editor.insertSpaces": false, "editor.detectIndentation": false</pre>
+VS Code:
+"[plaintext]": { "editor.insertSpaces": false, "editor.detectIndentation": false</pre>
