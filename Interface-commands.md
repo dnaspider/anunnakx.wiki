@@ -41,7 +41,7 @@ There are many options you can add. For instance, to make it loop until the wind
 <br>
 <br>Example of how to use it:
 <pre>
-&lt;wr:>&lt;win>r&lt;win->&lt;ifapp~:run,6,9>
+&lt;wr:>&lt;win>r&lt;win~>&lt;ifapp~:run,6,9>
 <br>
 d
 dd &lt;ifapp~:● db.txt - Visual Studio Code | db.txt - Visual Studio Code,1,1,&lt; odb:>
@@ -57,7 +57,7 @@ Notice, this example is using the fall through option where <code>D</code> <code
 There's a way to compress this using the setting <strong>ReplacerDb</strong>. To enable it, save this setting: <code>ReplacerDb c:/anu/db.txt</code>. That tells it it's storing the replacer stuff in db.txt. ReplacerDb example:
 <br><br>
 <pre>
-&lt;wr:>&lt;win>r&lt;win->&lt;ifapp~:run,6,9>
+&lt;wr:>&lt;win>r&lt;win~>&lt;ifapp~:run,6,9>
 <br>
 vs:.txt - Visual Studio Code 
 <br>
